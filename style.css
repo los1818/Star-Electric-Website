@@ -33,7 +33,7 @@
   justify-content: center;
 }
 .hiring-banner-link:hover { text-decoration: underline; }
-.hiring-banner-link strong { font-weight: 800; }
+.hiring-banner-link strong { font-weight: 800; font-size: 1.4rem; }
 .hiring-banner-link span { opacity: 0.8; }
 .hiring-banner-cta {
   font-weight: 700;
