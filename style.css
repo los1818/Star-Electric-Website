@@ -16,12 +16,12 @@
   justify-content: center;
   background: var(--yellow);
   color: var(--black);
-  font-size: 1rem;
+  font-size: 1.15rem;
   font-weight: 500;
-  padding: 14px 56px 14px 16px;
+  padding: 20px 64px 20px 16px;
   position: relative;
   z-index: 200;
-  min-height: 52px;
+  min-height: 64px;
 }
 .hiring-banner-link {
   display: flex;
